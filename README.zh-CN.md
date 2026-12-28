@@ -11,10 +11,10 @@ PRAXO-CORE（praxo-core、praxocore）是一个可嵌入、MIT 许可的 Agent �
 | 包名 | `PRAXO-CORE` |
 | 注册表 | [MATLAB File Exchange](https://www.mathworks.com/matlabcentral/fileexchange/185166-praxo-core) |
 | 安装 | `File Exchange entry 185166` |
-| 当前源码版本 | `0.22.0` |
+| 当前源码版本 | `0.23.0` |
 | 注册表发布 | 已发布 |
-| 发布状态 | published 0.10.0 on MATLAB File Exchange; source tag matlab/v0.22.0; MATLAB runtime unverified |
-| 规范源码标签 | [`matlab/v0.22.0`](https://github.com/axisvela/praxo-core/tree/matlab/v0.22.0) |
+| 发布状态 | published 0.10.0 on MATLAB File Exchange; source tag matlab/v0.23.0; MATLAB runtime unverified |
+| 规范源码标签 | [`matlab/v0.23.0`](https://github.com/axisvela/praxo-core/tree/matlab/v0.23.0) |
 | 层级 | Core |
 | 契约 | `SPEC_VERSION` `0.4.0` |
 | 文档 | [中文文档](https://axisvela.github.io/praxo-core/zh-CN/languages/matlab/) / [English](https://axisvela.github.io/praxo-core/languages/matlab/) |
